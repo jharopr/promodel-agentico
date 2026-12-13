@@ -1,0 +1,271 @@
+﻿replica,tabla,registro,campo,valor
+1,"LOCATIONS","ColaEnt","Total Entries",36
+1,"LOCATIONS","ColaEnt","Maximum Contents",1
+1,"LOCATIONS","Recepcion","Total Entries",36
+1,"LOCATIONS","Recepcion","Maximum Contents",2
+1,"LOCATIONS","ColaSol","Total Entries",71
+1,"LOCATIONS","ColaSol","Maximum Contents",4
+1,"LOCATIONS","ColaLote","Total Entries",17
+1,"LOCATIONS","ColaLote","Maximum Contents",1
+1,"LOCATIONS","Consulta","Total Entries",17
+1,"LOCATIONS","Consulta","Maximum Contents",2
+1,"RESOURCE STATES BY PERCENTAGE","Empleado.1","% Idle",38.0127083333333
+1,"RESOURCE STATES BY PERCENTAGE","Empleado.2","% Idle",35.7020833333333
+1,"RESOURCE STATES BY PERCENTAGE","Empleado","% Idle",36.8573958333333
+1,"VARIABLES","VMaxEsp1","Maximum Value",5.80499999999995
+1,"VARIABLES","VMaxEsp2","Maximum Value",2.375
+1,"VARIABLES","VMaxEsp2P","Maximum Value",47.658
+1,"VARIABLES","VIniLote","Maximum Value",471.1
+1,"VARIABLES","VNSol","Maximum Value",4
+2,"LOCATIONS","ColaEnt","Total Entries",36
+2,"LOCATIONS","ColaEnt","Maximum Contents",1
+2,"LOCATIONS","Recepcion","Total Entries",36
+2,"LOCATIONS","Recepcion","Maximum Contents",2
+2,"LOCATIONS","ColaSol","Total Entries",71
+2,"LOCATIONS","ColaSol","Maximum Contents",4
+2,"LOCATIONS","ColaLote","Total Entries",17
+2,"LOCATIONS","ColaLote","Maximum Contents",1
+2,"LOCATIONS","Consulta","Total Entries",17
+2,"LOCATIONS","Consulta","Maximum Contents",2
+2,"RESOURCE STATES BY PERCENTAGE","Empleado.1","% Idle",35.4660416666667
+2,"RESOURCE STATES BY PERCENTAGE","Empleado.2","% Idle",35.9645833333333
+2,"RESOURCE STATES BY PERCENTAGE","Empleado","% Idle",35.7153125
+2,"VARIABLES","VMaxEsp1","Maximum Value",4.25
+2,"VARIABLES","VMaxEsp2","Maximum Value",8.76200000000003
+2,"VARIABLES","VMaxEsp2P","Maximum Value",39.112
+2,"VARIABLES","VIniLote","Maximum Value",472.008
+2,"VARIABLES","VNSol","Maximum Value",4
+3,"LOCATIONS","ColaEnt","Total Entries",38
+3,"LOCATIONS","ColaEnt","Maximum Contents",1
+3,"LOCATIONS","Recepcion","Total Entries",38
+3,"LOCATIONS","Recepcion","Maximum Contents",2
+3,"LOCATIONS","ColaSol","Total Entries",81
+3,"LOCATIONS","ColaSol","Maximum Contents",4
+3,"LOCATIONS","ColaLote","Total Entries",20
+3,"LOCATIONS","ColaLote","Maximum Contents",1
+3,"LOCATIONS","Consulta","Total Entries",20
+3,"LOCATIONS","Consulta","Maximum Contents",2
+3,"RESOURCE STATES BY PERCENTAGE","Empleado.1","% Idle",29.0722916666667
+3,"RESOURCE STATES BY PERCENTAGE","Empleado.2","% Idle",31.17125
+3,"RESOURCE STATES BY PERCENTAGE","Empleado","% Idle",30.1217708333333
+3,"VARIABLES","VMaxEsp1","Maximum Value",5.565
+3,"VARIABLES","VMaxEsp2","Maximum Value",4.65300000000001
+3,"VARIABLES","VMaxEsp2P","Maximum Value",48.98
+3,"VARIABLES","VIniLote","Maximum Value",477.351
+3,"VARIABLES","VNSol","Maximum Value",4
+4,"LOCATIONS","ColaEnt","Total Entries",35
+4,"LOCATIONS","ColaEnt","Maximum Contents",1
+4,"LOCATIONS","Recepcion","Total Entries",35
+4,"LOCATIONS","Recepcion","Maximum Contents",2
+4,"LOCATIONS","ColaSol","Total Entries",61
+4,"LOCATIONS","ColaSol","Maximum Contents",4
+4,"LOCATIONS","ColaLote","Total Entries",15
+4,"LOCATIONS","ColaLote","Maximum Contents",1
+4,"LOCATIONS","Consulta","Total Entries",15
+4,"LOCATIONS","Consulta","Maximum Contents",1
+4,"RESOURCE STATES BY PERCENTAGE","Empleado.1","% Idle",43.0464583333333
+4,"RESOURCE STATES BY PERCENTAGE","Empleado.2","% Idle",42.6925
+4,"RESOURCE STATES BY PERCENTAGE","Empleado","% Idle",42.8694791666667
+4,"VARIABLES","VMaxEsp1","Maximum Value",7.35700000000003
+4,"VARIABLES","VMaxEsp2","Maximum Value",7.13
+4,"VARIABLES","VMaxEsp2P","Maximum Value",55.665
+4,"VARIABLES","VIniLote","Maximum Value",478.92
+4,"VARIABLES","VNSol","Maximum Value",4
+5,"LOCATIONS","ColaEnt","Total Entries",37
+5,"LOCATIONS","ColaEnt","Maximum Contents",2
+5,"LOCATIONS","Recepcion","Total Entries",37
+5,"LOCATIONS","Recepcion","Maximum Contents",2
+5,"LOCATIONS","ColaSol","Total Entries",72
+5,"LOCATIONS","ColaSol","Maximum Contents",4
+5,"LOCATIONS","ColaLote","Total Entries",18
+5,"LOCATIONS","ColaLote","Maximum Contents",1
+5,"LOCATIONS","Consulta","Total Entries",18
+5,"LOCATIONS","Consulta","Maximum Contents",2
+5,"RESOURCE STATES BY PERCENTAGE","Empleado.1","% Idle",33.9839583333333
+5,"RESOURCE STATES BY PERCENTAGE","Empleado.2","% Idle",32.3525
+5,"RESOURCE STATES BY PERCENTAGE","Empleado","% Idle",33.1682291666667
+5,"VARIABLES","VMaxEsp1","Maximum Value",18.079
+5,"VARIABLES","VMaxEsp2","Maximum Value",6.64400000000001
+5,"VARIABLES","VMaxEsp2P","Maximum Value",45.584
+5,"VARIABLES","VIniLote","Maximum Value",466.316
+5,"VARIABLES","VNSol","Maximum Value",4
+6,"LOCATIONS","ColaEnt","Total Entries",38
+6,"LOCATIONS","ColaEnt","Maximum Contents",1
+6,"LOCATIONS","Recepcion","Total Entries",38
+6,"LOCATIONS","Recepcion","Maximum Contents",2
+6,"LOCATIONS","ColaSol","Total Entries",71
+6,"LOCATIONS","ColaSol","Maximum Contents",4
+6,"LOCATIONS","ColaLote","Total Entries",17
+6,"LOCATIONS","ColaLote","Maximum Contents",1
+6,"LOCATIONS","Consulta","Total Entries",17
+6,"LOCATIONS","Consulta","Maximum Contents",2
+6,"RESOURCE STATES BY PERCENTAGE","Empleado.1","% Idle",31.8954166666667
+6,"RESOURCE STATES BY PERCENTAGE","Empleado.2","% Idle",31.9470833333333
+6,"RESOURCE STATES BY PERCENTAGE","Empleado","% Idle",31.92125
+6,"VARIABLES","VMaxEsp1","Maximum Value",6.887
+6,"VARIABLES","VMaxEsp2","Maximum Value",10.302
+6,"VARIABLES","VMaxEsp2P","Maximum Value",49.639
+6,"VARIABLES","VIniLote","Maximum Value",475.223
+6,"VARIABLES","VNSol","Maximum Value",4
+7,"LOCATIONS","ColaEnt","Total Entries",35
+7,"LOCATIONS","ColaEnt","Maximum Contents",1
+7,"LOCATIONS","Recepcion","Total Entries",35
+7,"LOCATIONS","Recepcion","Maximum Contents",2
+7,"LOCATIONS","ColaSol","Total Entries",77
+7,"LOCATIONS","ColaSol","Maximum Contents",4
+7,"LOCATIONS","ColaLote","Total Entries",19
+7,"LOCATIONS","ColaLote","Maximum Contents",1
+7,"LOCATIONS","Consulta","Total Entries",19
+7,"LOCATIONS","Consulta","Maximum Contents",2
+7,"RESOURCE STATES BY PERCENTAGE","Empleado.1","% Idle",32.085625
+7,"RESOURCE STATES BY PERCENTAGE","Empleado.2","% Idle",34.05
+7,"RESOURCE STATES BY PERCENTAGE","Empleado","% Idle",33.0678125
+7,"VARIABLES","VMaxEsp1","Maximum Value",3.42699999999996
+7,"VARIABLES","VMaxEsp2","Maximum Value",1.53399999999999
+7,"VARIABLES","VMaxEsp2P","Maximum Value",39.599
+7,"VARIABLES","VIniLote","Maximum Value",472.44
+7,"VARIABLES","VNSol","Maximum Value",4
+8,"LOCATIONS","ColaEnt","Total Entries",38
+8,"LOCATIONS","ColaEnt","Maximum Contents",2
+8,"LOCATIONS","Recepcion","Total Entries",38
+8,"LOCATIONS","Recepcion","Maximum Contents",2
+8,"LOCATIONS","ColaSol","Total Entries",71
+8,"LOCATIONS","ColaSol","Maximum Contents",4
+8,"LOCATIONS","ColaLote","Total Entries",17
+8,"LOCATIONS","ColaLote","Maximum Contents",1
+8,"LOCATIONS","Consulta","Total Entries",17
+8,"LOCATIONS","Consulta","Maximum Contents",2
+8,"RESOURCE STATES BY PERCENTAGE","Empleado.1","% Idle",36.5195833333333
+8,"RESOURCE STATES BY PERCENTAGE","Empleado.2","% Idle",33.4922916666667
+8,"RESOURCE STATES BY PERCENTAGE","Empleado","% Idle",35.0059375
+8,"VARIABLES","VMaxEsp1","Maximum Value",13.534
+8,"VARIABLES","VMaxEsp2","Maximum Value",9.53100000000001
+8,"VARIABLES","VMaxEsp2P","Maximum Value",44.521
+8,"VARIABLES","VIniLote","Maximum Value",458.814
+8,"VARIABLES","VNSol","Maximum Value",4
+9,"LOCATIONS","ColaEnt","Total Entries",35
+9,"LOCATIONS","ColaEnt","Maximum Contents",1
+9,"LOCATIONS","Recepcion","Total Entries",35
+9,"LOCATIONS","Recepcion","Maximum Contents",2
+9,"LOCATIONS","ColaSol","Total Entries",74
+9,"LOCATIONS","ColaSol","Maximum Contents",4
+9,"LOCATIONS","ColaLote","Total Entries",18
+9,"LOCATIONS","ColaLote","Maximum Contents",1
+9,"LOCATIONS","Consulta","Total Entries",18
+9,"LOCATIONS","Consulta","Maximum Contents",2
+9,"RESOURCE STATES BY PERCENTAGE","Empleado.1","% Idle",38.6520833333333
+9,"RESOURCE STATES BY PERCENTAGE","Empleado.2","% Idle",38.3422916666667
+9,"RESOURCE STATES BY PERCENTAGE","Empleado","% Idle",38.4971875
+9,"VARIABLES","VMaxEsp1","Maximum Value",7.40899999999996
+9,"VARIABLES","VMaxEsp2","Maximum Value",8.80799999999999
+9,"VARIABLES","VMaxEsp2P","Maximum Value",42.385
+9,"VARIABLES","VIniLote","Maximum Value",475.433
+9,"VARIABLES","VNSol","Maximum Value",4
+10,"LOCATIONS","ColaEnt","Total Entries",36
+10,"LOCATIONS","ColaEnt","Maximum Contents",1
+10,"LOCATIONS","Recepcion","Total Entries",36
+10,"LOCATIONS","Recepcion","Maximum Contents",2
+10,"LOCATIONS","ColaSol","Total Entries",60
+10,"LOCATIONS","ColaSol","Maximum Contents",4
+10,"LOCATIONS","ColaLote","Total Entries",15
+10,"LOCATIONS","ColaLote","Maximum Contents",1
+10,"LOCATIONS","Consulta","Total Entries",15
+10,"LOCATIONS","Consulta","Maximum Contents",2
+10,"RESOURCE STATES BY PERCENTAGE","Empleado.1","% Idle",37.850625
+10,"RESOURCE STATES BY PERCENTAGE","Empleado.2","% Idle",37.0452083333333
+10,"RESOURCE STATES BY PERCENTAGE","Empleado","% Idle",37.4479166666667
+10,"VARIABLES","VMaxEsp1","Maximum Value",6.685
+10,"VARIABLES","VMaxEsp2","Maximum Value",8.32699999999994
+10,"VARIABLES","VMaxEsp2P","Maximum Value",63.6320000000001
+10,"VARIABLES","VIniLote","Maximum Value",459.495
+10,"VARIABLES","VNSol","Maximum Value",4
+11,"LOCATIONS","ColaEnt","Total Entries",37
+11,"LOCATIONS","ColaEnt","Maximum Contents",1
+11,"LOCATIONS","Recepcion","Total Entries",37
+11,"LOCATIONS","Recepcion","Maximum Contents",2
+11,"LOCATIONS","ColaSol","Total Entries",72
+11,"LOCATIONS","ColaSol","Maximum Contents",4
+11,"LOCATIONS","ColaLote","Total Entries",18
+11,"LOCATIONS","ColaLote","Maximum Contents",1
+11,"LOCATIONS","Consulta","Total Entries",18
+11,"LOCATIONS","Consulta","Maximum Contents",1
+11,"RESOURCE STATES BY PERCENTAGE","Empleado.1","% Idle",35.8041666666667
+11,"RESOURCE STATES BY PERCENTAGE","Empleado.2","% Idle",35.811875
+11,"RESOURCE STATES BY PERCENTAGE","Empleado","% Idle",35.8080208333333
+11,"VARIABLES","VMaxEsp1","Maximum Value",5.981
+11,"VARIABLES","VMaxEsp2","Maximum Value",9.411
+11,"VARIABLES","VMaxEsp2P","Maximum Value",52.172
+11,"VARIABLES","VIniLote","Maximum Value",458.328
+11,"VARIABLES","VNSol","Maximum Value",4
+12,"LOCATIONS","ColaEnt","Total Entries",34
+12,"LOCATIONS","ColaEnt","Maximum Contents",1
+12,"LOCATIONS","Recepcion","Total Entries",34
+12,"LOCATIONS","Recepcion","Maximum Contents",2
+12,"LOCATIONS","ColaSol","Total Entries",68
+12,"LOCATIONS","ColaSol","Maximum Contents",4
+12,"LOCATIONS","ColaLote","Total Entries",17
+12,"LOCATIONS","ColaLote","Maximum Contents",1
+12,"LOCATIONS","Consulta","Total Entries",17
+12,"LOCATIONS","Consulta","Maximum Contents",2
+12,"RESOURCE STATES BY PERCENTAGE","Empleado.1","% Idle",40.505625
+12,"RESOURCE STATES BY PERCENTAGE","Empleado.2","% Idle",40.0583333333333
+12,"RESOURCE STATES BY PERCENTAGE","Empleado","% Idle",40.2819791666667
+12,"VARIABLES","VMaxEsp1","Maximum Value",5.12199999999996
+12,"VARIABLES","VMaxEsp2","Maximum Value",2.97499999999999
+12,"VARIABLES","VMaxEsp2P","Maximum Value",39.9349999999999
+12,"VARIABLES","VIniLote","Maximum Value",466.793
+12,"VARIABLES","VNSol","Maximum Value",4
+13,"LOCATIONS","ColaEnt","Total Entries",39
+13,"LOCATIONS","ColaEnt","Maximum Contents",1
+13,"LOCATIONS","Recepcion","Total Entries",39
+13,"LOCATIONS","Recepcion","Maximum Contents",2
+13,"LOCATIONS","ColaSol","Total Entries",71
+13,"LOCATIONS","ColaSol","Maximum Contents",4
+13,"LOCATIONS","ColaLote","Total Entries",17
+13,"LOCATIONS","ColaLote","Maximum Contents",1
+13,"LOCATIONS","Consulta","Total Entries",17
+13,"LOCATIONS","Consulta","Maximum Contents",2
+13,"RESOURCE STATES BY PERCENTAGE","Empleado.1","% Idle",32.5270833333333
+13,"RESOURCE STATES BY PERCENTAGE","Empleado.2","% Idle",31.51875
+13,"RESOURCE STATES BY PERCENTAGE","Empleado","% Idle",32.0229166666667
+13,"VARIABLES","VMaxEsp1","Maximum Value",4.25700000000001
+13,"VARIABLES","VMaxEsp2","Maximum Value",6.415
+13,"VARIABLES","VMaxEsp2P","Maximum Value",41.4760000000001
+13,"VARIABLES","VIniLote","Maximum Value",472.454
+13,"VARIABLES","VNSol","Maximum Value",4
+14,"LOCATIONS","ColaEnt","Total Entries",35
+14,"LOCATIONS","ColaEnt","Maximum Contents",1
+14,"LOCATIONS","Recepcion","Total Entries",35
+14,"LOCATIONS","Recepcion","Maximum Contents",2
+14,"LOCATIONS","ColaSol","Total Entries",65
+14,"LOCATIONS","ColaSol","Maximum Contents",4
+14,"LOCATIONS","ColaLote","Total Entries",16
+14,"LOCATIONS","ColaLote","Maximum Contents",1
+14,"LOCATIONS","Consulta","Total Entries",16
+14,"LOCATIONS","Consulta","Maximum Contents",2
+14,"RESOURCE STATES BY PERCENTAGE","Empleado.1","% Idle",47.1664583333333
+14,"RESOURCE STATES BY PERCENTAGE","Empleado.2","% Idle",45.90125
+14,"RESOURCE STATES BY PERCENTAGE","Empleado","% Idle",46.5338541666667
+14,"VARIABLES","VMaxEsp1","Maximum Value",5.58800000000002
+14,"VARIABLES","VMaxEsp2","Maximum Value",2.136
+14,"VARIABLES","VMaxEsp2P","Maximum Value",42.48
+14,"VARIABLES","VIniLote","Maximum Value",461.793
+14,"VARIABLES","VNSol","Maximum Value",4
+15,"LOCATIONS","ColaEnt","Total Entries",36
+15,"LOCATIONS","ColaEnt","Maximum Contents",1
+15,"LOCATIONS","Recepcion","Total Entries",36
+15,"LOCATIONS","Recepcion","Maximum Contents",2
+15,"LOCATIONS","ColaSol","Total Entries",59
+15,"LOCATIONS","ColaSol","Maximum Contents",4
+15,"LOCATIONS","ColaLote","Total Entries",14
+15,"LOCATIONS","ColaLote","Maximum Contents",1
+15,"LOCATIONS","Consulta","Total Entries",14
+15,"LOCATIONS","Consulta","Maximum Contents",1
+15,"RESOURCE STATES BY PERCENTAGE","Empleado.1","% Idle",44.2202083333333
+15,"RESOURCE STATES BY PERCENTAGE","Empleado.2","% Idle",44.3679166666667
+15,"RESOURCE STATES BY PERCENTAGE","Empleado","% Idle",44.2940625
+15,"VARIABLES","VMaxEsp1","Maximum Value",2.66400000000002
+15,"VARIABLES","VMaxEsp2","Maximum Value",0
+15,"VARIABLES","VMaxEsp2P","Maximum Value",59.791
+15,"VARIABLES","VIniLote","Maximum Value",468.993
+15,"VARIABLES","VNSol","Maximum Value",4

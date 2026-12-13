@@ -1,0 +1,19 @@
+registro,campo,n,min,rep_min,max,rep_max,promedio,rep1,min_min,max_min
+ColaEnt,Total Entries,15,34,12,39,13,36.33,36.0
+ColaEnt,Maximum Contents,15,1,1,2,5,1.133,1.0
+Recepcion,Total Entries,15,34,12,39,13,36.33,36.0
+Recepcion,Maximum Contents,15,2,1,2,1,2,2.0
+ColaSol,Total Entries,15,59,15,81,3,69.6,71.0
+ColaSol,Maximum Contents,15,4,1,4,1,4,4.0
+ColaLote,Total Entries,15,14,15,20,3,17,17.0
+ColaLote,Maximum Contents,15,1,1,1,1,1,1.0
+Consulta,Total Entries,15,14,15,20,3,17,17.0
+Consulta,Maximum Contents,15,1,4,2,1,1.8,2.0
+Empleado.1,% Idle,15,29.07,3,47.17,14,37.12,38.0127083333333,139.55,226.40
+Empleado.2,% Idle,15,31.17,3,45.9,14,36.69,35.7020833333333,149.62,220.33
+Empleado,% Idle,15,30.12,3,46.53,14,36.91,36.8573958333333,144.58,223.36
+VMaxEsp1,Maximum Value,15,2.664,15,18.08,5,6.841,5.80499999999995
+VMaxEsp2,Maximum Value,15,0,15,10.3,6,5.934,2.375
+VMaxEsp2P,Maximum Value,15,39.11,2,63.63,10,47.51,47.658
+VIniLote,Maximum Value,15,458.3,11,478.9,4,469,471.1
+VNSol,Maximum Value,15,4,1,4,1,4,4.0

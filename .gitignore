@@ -1,0 +1,17 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+
+# Configuración local de Claude Code
+.claude/settings.local.json
+
+# Archivos temporales y salidas crudas de ProModel (se regeneran al correr el modelo)
+*.bak
+*.rdb
+*.rdt
+*.SED
+*.RESL
+
+# Material del curso (derechos del docente): solo local
+docs/

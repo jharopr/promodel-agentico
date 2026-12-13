@@ -10,4 +10,18 @@
 
 Automatizar el modelado en ProModel desde Python y preparar una Skill para Claude y Codex: crear locaciones, entidades y procesos, guardar un `.mod` auténtico, ejecutar la simulación y validar resultados.
 
-La captura del usuario muestra una activación exitosa de `ProModelData`. La activación de `ProModel`, sus métodos, la versión y las restricciones de licencia siguen pendientes de verificación. No asumir métodos COM por el nombre del componente.
+En ProModel Student (9.3) el modelo se construye mediante la interfaz gráfica (`pywinauto`); no se usa COM para construir. Los resultados se leen con el componente COM de 32 bits `RDBDataServer`. No asumir métodos COM por el nombre del componente.
+
+# Skills
+
+Leer la skill que corresponda antes de trabajar. Están en `.claude/skills/` y Claude Code las carga solo; Codex y otros agentes deben leer el `SKILL.md` directamente.
+
+| Skill | Cuándo |
+| --- | --- |
+| `.claude/skills/promodel-modelar-caso/SKILL.md` | Resolver un caso de principio a fin (empezar aquí) |
+| `.claude/skills/promodel-estilo-curso/SKILL.md` | Convenciones del curso y del layout |
+| `.claude/skills/promodel-ui/SKILL.md` | Construir, editar y correr el modelo en la interfaz |
+| `.claude/skills/promodel-resultados/SKILL.md` | Leer resultados del `.rdb` |
+
+- Enunciados en `ejemplos/`; soluciones (`.mod`, `.md`, layout y resúmenes CSV) en `soluciones/`.
+- La automatización mueve el mouse real: pedir al usuario que no toque ProModel mientras dura.
