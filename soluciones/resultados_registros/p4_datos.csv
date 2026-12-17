@@ -1,0 +1,214 @@
+﻿replica,tabla,registro,campo,valor
+1,"LOCATIONS","ColaRecep","Total Entries",59
+1,"LOCATIONS","ColaRecep","Average Minutes Per Entry",0.410118644067797
+1,"LOCATIONS","ColaRecep","Maximum Contents",2
+1,"LOCATIONS","ColaRecep","Current Contents",0
+1,"LOCATIONS","ColaRecep","% Util",5.04104670771337E-06
+1,"LOCATIONS","Recepcion","Total Entries",59
+1,"LOCATIONS","Recepcion","Average Minutes Per Entry",4.57864406779661
+1,"LOCATIONS","Recepcion","Maximum Contents",2
+1,"LOCATIONS","Recepcion","Current Contents",1
+1,"LOCATIONS","Recepcion","% Util",28.1395833333333
+1,"LOCATIONS","ColaRegistro","Total Entries",31
+1,"LOCATIONS","ColaRegistro","Average Minutes Per Entry",1.66741935483871
+1,"LOCATIONS","ColaRegistro","Maximum Contents",2
+1,"LOCATIONS","ColaRegistro","Current Contents",0
+1,"LOCATIONS","ColaRegistro","% Util",1.07687607687608E-05
+1,"LOCATIONS","Registro","Total Entries",31
+1,"LOCATIONS","Registro","Average Minutes Per Entry",6.27609677419355
+1,"LOCATIONS","Registro","Maximum Contents",1
+1,"LOCATIONS","Registro","Current Contents",1
+1,"LOCATIONS","Registro","% Util",40.533125
+1,"LOCATIONS","ColaReclamo","Total Entries",12
+1,"LOCATIONS","ColaReclamo","Average Minutes Per Entry",0
+1,"LOCATIONS","ColaReclamo","Maximum Contents",1
+1,"LOCATIONS","ColaReclamo","Current Contents",0
+1,"LOCATIONS","ColaReclamo","% Util",0
+1,"LOCATIONS","Reclamos","Total Entries",12
+1,"LOCATIONS","Reclamos","Average Minutes Per Entry",5.1
+1,"LOCATIONS","Reclamos","Maximum Contents",2
+1,"LOCATIONS","Reclamos","Current Contents",0
+1,"LOCATIONS","Reclamos","% Util",6.375
+1,"LOCATIONS","Salida","Total Entries",57
+1,"LOCATIONS","Salida","Average Minutes Per Entry",0
+1,"LOCATIONS","Salida","Maximum Contents",1
+1,"LOCATIONS","Salida","Current Contents",0
+1,"LOCATIONS","Salida","% Util",0
+1,"RESOURCES","Recepcionista1*","Number Of Times Used",39
+1,"RESOURCES","Recepcionista1*","% Util",39.7614583333333
+1,"RESOURCES","Recepcionista2*","Number Of Times Used",20
+1,"RESOURCES","Recepcionista2*","% Util",16.5177083333333
+1,"RESOURCES","Registrador*","Number Of Times Used",31
+1,"RESOURCES","Registrador*","% Util",40.533125
+1,"RESOURCES","OpReclamo1*","Number Of Times Used",10
+1,"RESOURCES","OpReclamo1*","% Util",10.2620833333333
+1,"RESOURCES","OpReclamo2*","Number Of Times Used",2
+1,"RESOURCES","OpReclamo2*","% Util",2.48791666666667
+1,"RESOURCE STATES BY PERCENTAGE","Recepcionista1","% In Use",39.7614583333333
+1,"RESOURCE STATES BY PERCENTAGE","Recepcionista1","% Idle",47.7385416666667
+1,"RESOURCE STATES BY PERCENTAGE","Recepcionista1","% Down",12.5
+1,"RESOURCE STATES BY PERCENTAGE","Recepcionista2","% In Use",16.5177083333333
+1,"RESOURCE STATES BY PERCENTAGE","Recepcionista2","% Idle",70.9822916666667
+1,"RESOURCE STATES BY PERCENTAGE","Recepcionista2","% Down",12.5
+1,"RESOURCE STATES BY PERCENTAGE","Registrador","% In Use",40.533125
+1,"RESOURCE STATES BY PERCENTAGE","Registrador","% Idle",46.966875
+1,"RESOURCE STATES BY PERCENTAGE","Registrador","% Down",12.5
+1,"RESOURCE STATES BY PERCENTAGE","OpReclamo1","% In Use",10.2620833333333
+1,"RESOURCE STATES BY PERCENTAGE","OpReclamo1","% Idle",77.2379166666667
+1,"RESOURCE STATES BY PERCENTAGE","OpReclamo1","% Down",12.5
+1,"RESOURCE STATES BY PERCENTAGE","OpReclamo2","% In Use",2.48791666666667
+1,"RESOURCE STATES BY PERCENTAGE","OpReclamo2","% Idle",85.0120833333333
+1,"RESOURCE STATES BY PERCENTAGE","OpReclamo2","% Down",12.5
+1,"ENTITY ACTIVITY","Ciudadano","Total Exits",57
+1,"ENTITY ACTIVITY","Ciudadano","Current Quantity In System",2
+1,"ENTITY ACTIVITY","Ciudadano","Average Minutes In System",10.4205789473684
+1,"VARIABLES","VAtendidos","Current Value",57
+1,"VARIABLES","VConsultas","Current Value",19
+1,"VARIABLES","VRegistros","Current Value",30
+1,"VARIABLES","VReclamos","Current Value",12
+1,"VARIABLES","VTSist","Current Value",593.973
+1,"VARIABLES","VTProm","Current Value",10.4205789473684
+1,"VARIABLES","VMedia","Current Value",14.5
+1,"ENTITY ACTIVITY COSTING","Ciudadano","Explicit Exits",57
+2,"LOCATIONS","ColaRecep","Total Entries",69
+2,"LOCATIONS","ColaRecep","Average Minutes Per Entry",0.571449275362319
+2,"LOCATIONS","ColaRecep","Maximum Contents",2
+2,"LOCATIONS","ColaRecep","Current Contents",0
+2,"LOCATIONS","ColaRecep","% Util",8.21459154792488E-06
+2,"LOCATIONS","Recepcion","Total Entries",69
+2,"LOCATIONS","Recepcion","Average Minutes Per Entry",4.22210144927536
+2,"LOCATIONS","Recepcion","Maximum Contents",2
+2,"LOCATIONS","Recepcion","Current Contents",0
+2,"LOCATIONS","Recepcion","% Util",30.3463541666667
+2,"LOCATIONS","ColaRegistro","Total Entries",34
+2,"LOCATIONS","ColaRegistro","Average Minutes Per Entry",12.4533529411765
+2,"LOCATIONS","ColaRegistro","Maximum Contents",4
+2,"LOCATIONS","ColaRegistro","Current Contents",0
+2,"LOCATIONS","ColaRegistro","% Util",8.82113382113382E-05
+2,"LOCATIONS","Registro","Total Entries",34
+2,"LOCATIONS","Registro","Average Minutes Per Entry",6.55294117647059
+2,"LOCATIONS","Registro","Maximum Contents",1
+2,"LOCATIONS","Registro","Current Contents",0
+2,"LOCATIONS","Registro","% Util",46.4166666666667
+2,"LOCATIONS","ColaReclamo","Total Entries",20
+2,"LOCATIONS","ColaReclamo","Average Minutes Per Entry",0.057
+2,"LOCATIONS","ColaReclamo","Maximum Contents",1
+2,"LOCATIONS","ColaReclamo","Current Contents",0
+2,"LOCATIONS","ColaReclamo","% Util",2.37500237500238E-07
+2,"LOCATIONS","Reclamos","Total Entries",20
+2,"LOCATIONS","Reclamos","Average Minutes Per Entry",4.8598
+2,"LOCATIONS","Reclamos","Maximum Contents",1
+2,"LOCATIONS","Reclamos","Current Contents",0
+2,"LOCATIONS","Reclamos","% Util",10.1245833333333
+2,"LOCATIONS","Salida","Total Entries",69
+2,"LOCATIONS","Salida","Average Minutes Per Entry",0
+2,"LOCATIONS","Salida","Maximum Contents",1
+2,"LOCATIONS","Salida","Current Contents",0
+2,"LOCATIONS","Salida","% Util",0
+2,"RESOURCES","Recepcionista1*","Number Of Times Used",42
+2,"RESOURCES","Recepcionista1*","% Util",38.62875
+2,"RESOURCES","Recepcionista2*","Number Of Times Used",27
+2,"RESOURCES","Recepcionista2*","% Util",22.0639583333333
+2,"RESOURCES","Registrador*","Number Of Times Used",34
+2,"RESOURCES","Registrador*","% Util",46.4166666666667
+2,"RESOURCES","OpReclamo1*","Number Of Times Used",15
+2,"RESOURCES","OpReclamo1*","% Util",14.7841666666667
+2,"RESOURCES","OpReclamo2*","Number Of Times Used",5
+2,"RESOURCES","OpReclamo2*","% Util",5.465
+2,"RESOURCE STATES BY PERCENTAGE","Recepcionista1","% In Use",38.62875
+2,"RESOURCE STATES BY PERCENTAGE","Recepcionista1","% Idle",48.87125
+2,"RESOURCE STATES BY PERCENTAGE","Recepcionista1","% Down",12.5
+2,"RESOURCE STATES BY PERCENTAGE","Recepcionista2","% In Use",22.0639583333333
+2,"RESOURCE STATES BY PERCENTAGE","Recepcionista2","% Idle",65.4360416666667
+2,"RESOURCE STATES BY PERCENTAGE","Recepcionista2","% Down",12.5
+2,"RESOURCE STATES BY PERCENTAGE","Registrador","% In Use",46.4166666666667
+2,"RESOURCE STATES BY PERCENTAGE","Registrador","% Idle",41.0833333333333
+2,"RESOURCE STATES BY PERCENTAGE","Registrador","% Down",12.5
+2,"RESOURCE STATES BY PERCENTAGE","OpReclamo1","% In Use",14.7841666666667
+2,"RESOURCE STATES BY PERCENTAGE","OpReclamo1","% Idle",72.7158333333333
+2,"RESOURCE STATES BY PERCENTAGE","OpReclamo1","% Down",12.5
+2,"RESOURCE STATES BY PERCENTAGE","OpReclamo2","% In Use",5.465
+2,"RESOURCE STATES BY PERCENTAGE","OpReclamo2","% Idle",82.035
+2,"RESOURCE STATES BY PERCENTAGE","OpReclamo2","% Down",12.5
+2,"ENTITY ACTIVITY","Ciudadano","Total Exits",69
+2,"ENTITY ACTIVITY","Ciudadano","Current Quantity In System",0
+2,"ENTITY ACTIVITY","Ciudadano","Average Minutes In System",15.5841304347826
+2,"VARIABLES","VAtendidos","Current Value",69
+2,"VARIABLES","VConsultas","Current Value",17
+2,"VARIABLES","VRegistros","Current Value",34
+2,"VARIABLES","VReclamos","Current Value",20
+2,"VARIABLES","VTSist","Current Value",1075.305
+2,"VARIABLES","VTProm","Current Value",15.5841304347826
+2,"VARIABLES","VMedia","Current Value",14.5
+2,"ENTITY ACTIVITY COSTING","Ciudadano","Explicit Exits",69
+3,"LOCATIONS","ColaRecep","Total Entries",52
+3,"LOCATIONS","ColaRecep","Average Minutes Per Entry",0.242057692307692
+3,"LOCATIONS","ColaRecep","Maximum Contents",1
+3,"LOCATIONS","ColaRecep","Current Contents",0
+3,"LOCATIONS","ColaRecep","% Util",2.62229428896096E-06
+3,"LOCATIONS","Recepcion","Total Entries",52
+3,"LOCATIONS","Recepcion","Average Minutes Per Entry",4.11044230769231
+3,"LOCATIONS","Recepcion","Maximum Contents",2
+3,"LOCATIONS","Recepcion","Current Contents",2
+3,"LOCATIONS","Recepcion","% Util",22.2648958333333
+3,"LOCATIONS","ColaRegistro","Total Entries",33
+3,"LOCATIONS","ColaRegistro","Average Minutes Per Entry",3.46524242424242
+3,"LOCATIONS","ColaRegistro","Maximum Contents",2
+3,"LOCATIONS","ColaRegistro","Current Contents",0
+3,"LOCATIONS","ColaRegistro","% Util",2.38235654902322E-05
+3,"LOCATIONS","Registro","Total Entries",33
+3,"LOCATIONS","Registro","Average Minutes Per Entry",6.65936363636364
+3,"LOCATIONS","Registro","Maximum Contents",1
+3,"LOCATIONS","Registro","Current Contents",0
+3,"LOCATIONS","Registro","% Util",45.783125
+3,"LOCATIONS","ColaReclamo","Total Entries",15
+3,"LOCATIONS","ColaReclamo","Average Minutes Per Entry",0
+3,"LOCATIONS","ColaReclamo","Maximum Contents",1
+3,"LOCATIONS","ColaReclamo","Current Contents",0
+3,"LOCATIONS","ColaReclamo","% Util",0
+3,"LOCATIONS","Reclamos","Total Entries",15
+3,"LOCATIONS","Reclamos","Average Minutes Per Entry",4.23946666666667
+3,"LOCATIONS","Reclamos","Maximum Contents",2
+3,"LOCATIONS","Reclamos","Current Contents",0
+3,"LOCATIONS","Reclamos","% Util",6.62416666666667
+3,"LOCATIONS","Salida","Total Entries",50
+3,"LOCATIONS","Salida","Average Minutes Per Entry",0
+3,"LOCATIONS","Salida","Maximum Contents",1
+3,"LOCATIONS","Salida","Current Contents",0
+3,"LOCATIONS","Salida","% Util",0
+3,"RESOURCES","Recepcionista1*","Number Of Times Used",37
+3,"RESOURCES","Recepcionista1*","% Util",31.6454166666667
+3,"RESOURCES","Recepcionista2*","Number Of Times Used",15
+3,"RESOURCES","Recepcionista2*","% Util",12.884375
+3,"RESOURCES","Registrador*","Number Of Times Used",33
+3,"RESOURCES","Registrador*","% Util",45.783125
+3,"RESOURCES","OpReclamo1*","Number Of Times Used",11
+3,"RESOURCES","OpReclamo1*","% Util",9.91666666666667
+3,"RESOURCES","OpReclamo2*","Number Of Times Used",4
+3,"RESOURCES","OpReclamo2*","% Util",3.33166666666667
+3,"RESOURCE STATES BY PERCENTAGE","Recepcionista1","% In Use",31.6454166666667
+3,"RESOURCE STATES BY PERCENTAGE","Recepcionista1","% Idle",55.8545833333333
+3,"RESOURCE STATES BY PERCENTAGE","Recepcionista1","% Down",12.5
+3,"RESOURCE STATES BY PERCENTAGE","Recepcionista2","% In Use",12.884375
+3,"RESOURCE STATES BY PERCENTAGE","Recepcionista2","% Idle",74.615625
+3,"RESOURCE STATES BY PERCENTAGE","Recepcionista2","% Down",12.5
+3,"RESOURCE STATES BY PERCENTAGE","Registrador","% In Use",45.783125
+3,"RESOURCE STATES BY PERCENTAGE","Registrador","% Idle",41.716875
+3,"RESOURCE STATES BY PERCENTAGE","Registrador","% Down",12.5
+3,"RESOURCE STATES BY PERCENTAGE","OpReclamo1","% In Use",9.91666666666667
+3,"RESOURCE STATES BY PERCENTAGE","OpReclamo1","% Idle",77.5833333333333
+3,"RESOURCE STATES BY PERCENTAGE","OpReclamo1","% Down",12.5
+3,"RESOURCE STATES BY PERCENTAGE","OpReclamo2","% In Use",3.33166666666667
+3,"RESOURCE STATES BY PERCENTAGE","OpReclamo2","% Idle",84.1683333333333
+3,"RESOURCE STATES BY PERCENTAGE","OpReclamo2","% Down",12.5
+3,"ENTITY ACTIVITY","Ciudadano","Total Exits",50
+3,"ENTITY ACTIVITY","Ciudadano","Current Quantity In System",2
+3,"ENTITY ACTIVITY","Ciudadano","Average Minutes In System",12.38698
+3,"VARIABLES","VAtendidos","Current Value",50
+3,"VARIABLES","VConsultas","Current Value",10
+3,"VARIABLES","VRegistros","Current Value",33
+3,"VARIABLES","VReclamos","Current Value",15
+3,"VARIABLES","VTSist","Current Value",619.349
+3,"VARIABLES","VTProm","Current Value",12.38698
+3,"VARIABLES","VMedia","Current Value",14.5
+3,"ENTITY ACTIVITY COSTING","Ciudadano","Explicit Exits",50

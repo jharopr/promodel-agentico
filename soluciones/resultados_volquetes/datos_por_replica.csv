@@ -1,0 +1,169 @@
+﻿replica,tabla,registro,campo,valor
+1,"LOCATIONS","Patio","Total Entries",331
+1,"LOCATIONS","Patio","Average Minutes Per Entry",0
+1,"LOCATIONS","Patio","Average Contents",0
+1,"LOCATIONS","Patio","Maximum Contents",1
+1,"LOCATIONS","ColaPatio","Total Entries",505
+1,"LOCATIONS","ColaPatio","Average Minutes Per Entry",91.1276673267327
+1,"LOCATIONS","ColaPatio","Average Contents",4.51171294117647
+1,"LOCATIONS","ColaPatio","Maximum Contents",10
+1,"LOCATIONS","Carga","Total Entries",495
+1,"LOCATIONS","Carga","Average Minutes Per Entry",8.1421595959596
+1,"LOCATIONS","Carga","Average Contents",0.395134215686275
+1,"LOCATIONS","Carga","Maximum Contents",2
+1,"LOCATIONS","Botadero","Total Entries",495
+1,"LOCATIONS","Botadero","Average Minutes Per Entry",8.05462828282828
+1,"LOCATIONS","Botadero","Average Contents",0.39088637254902
+1,"LOCATIONS","Botadero","Maximum Contents",4
+1,"RESOURCE STATES BY PERCENTAGE","Pala.1","% Idle",80.2994803921569
+1,"RESOURCE STATES BY PERCENTAGE","Pala.2","% Idle",80.1870980392157
+1,"RESOURCE STATES BY PERCENTAGE","Pala","% Idle",80.2432892156863
+1,"ENTITY ACTIVITY","Volquete","Total Exits",10
+1,"ENTITY ACTIVITY","Material","Total Exits",331
+1,"VARIABLES","VStock","Current Value",344.01181602478
+1,"VARIABLES","VTon","Current Value",4950
+1,"VARIABLES","VNCarg","Current Value",495
+1,"VARIABLES","VSumEsp","Current Value",45486.2650000001
+1,"VARIABLES","VEspProm","Current Value",91.8914444444446
+1,"VARIABLES","VMaxEsp","Current Value",379.103
+1,"VARIABLES","VFin","Current Value",1
+2,"LOCATIONS","Patio","Total Entries",350
+2,"LOCATIONS","Patio","Average Minutes Per Entry",0
+2,"LOCATIONS","Patio","Average Contents",0
+2,"LOCATIONS","Patio","Maximum Contents",1
+2,"LOCATIONS","ColaPatio","Total Entries",523
+2,"LOCATIONS","ColaPatio","Average Minutes Per Entry",86.8545965583174
+2,"LOCATIONS","ColaPatio","Average Contents",4.4534268627451
+2,"LOCATIONS","ColaPatio","Maximum Contents",10
+2,"LOCATIONS","Carga","Total Entries",513
+2,"LOCATIONS","Carga","Average Minutes Per Entry",8.06124561403509
+2,"LOCATIONS","Carga","Average Contents",0.405433235294118
+2,"LOCATIONS","Carga","Maximum Contents",2
+2,"LOCATIONS","Botadero","Total Entries",513
+2,"LOCATIONS","Botadero","Average Minutes Per Entry",8.02772904483431
+2,"LOCATIONS","Botadero","Average Contents",0.403747549019608
+2,"LOCATIONS","Botadero","Maximum Contents",4
+2,"RESOURCE STATES BY PERCENTAGE","Pala.1","% Idle",79.7103235294118
+2,"RESOURCE STATES BY PERCENTAGE","Pala.2","% Idle",79.7463529411765
+2,"RESOURCE STATES BY PERCENTAGE","Pala","% Idle",79.7283382352941
+2,"ENTITY ACTIVITY","Volquete","Total Exits",10
+2,"ENTITY ACTIVITY","Material","Total Exits",350
+2,"VARIABLES","VStock","Current Value",468.663690567017
+2,"VARIABLES","VTon","Current Value",5130
+2,"VARIABLES","VNCarg","Current Value",513
+2,"VARIABLES","VSumEsp","Current Value",45217.139
+2,"VARIABLES","VEspProm","Current Value",88.1425711500974
+2,"VARIABLES","VMaxEsp","Current Value",406.692
+2,"VARIABLES","VFin","Current Value",1
+3,"LOCATIONS","Patio","Total Entries",331
+3,"LOCATIONS","Patio","Average Minutes Per Entry",0
+3,"LOCATIONS","Patio","Average Contents",0
+3,"LOCATIONS","Patio","Maximum Contents",1
+3,"LOCATIONS","ColaPatio","Total Entries",501
+3,"LOCATIONS","ColaPatio","Average Minutes Per Entry",92.6832634730539
+3,"LOCATIONS","ColaPatio","Average Contents",4.55238382352941
+3,"LOCATIONS","ColaPatio","Maximum Contents",10
+3,"LOCATIONS","Carga","Total Entries",491
+3,"LOCATIONS","Carga","Average Minutes Per Entry",7.90591446028513
+3,"LOCATIONS","Carga","Average Contents",0.380569019607843
+3,"LOCATIONS","Carga","Maximum Contents",2
+3,"LOCATIONS","Botadero","Total Entries",491
+3,"LOCATIONS","Botadero","Average Minutes Per Entry",8.07806924643585
+3,"LOCATIONS","Botadero","Average Contents",0.388856078431373
+3,"LOCATIONS","Botadero","Maximum Contents",5
+3,"RESOURCE STATES BY PERCENTAGE","Pala.1","% Idle",80.9247745098039
+3,"RESOURCE STATES BY PERCENTAGE","Pala.2","% Idle",81.0183235294118
+3,"RESOURCE STATES BY PERCENTAGE","Pala","% Idle",80.9715490196078
+3,"ENTITY ACTIVITY","Volquete","Total Exits",10
+3,"ENTITY ACTIVITY","Material","Total Exits",331
+3,"VARIABLES","VStock","Current Value",367.250674247742
+3,"VARIABLES","VTon","Current Value",4910
+3,"VARIABLES","VNCarg","Current Value",491
+3,"VARIABLES","VSumEsp","Current Value",46284.754
+3,"VARIABLES","VEspProm","Current Value",94.266301425662
+3,"VARIABLES","VMaxEsp","Current Value",313.398
+3,"VARIABLES","VFin","Current Value",1
+4,"LOCATIONS","Patio","Total Entries",336
+4,"LOCATIONS","Patio","Average Minutes Per Entry",0
+4,"LOCATIONS","Patio","Average Contents",0
+4,"LOCATIONS","Patio","Maximum Contents",1
+4,"LOCATIONS","ColaPatio","Total Entries",496
+4,"LOCATIONS","ColaPatio","Average Minutes Per Entry",98.0393991935484
+4,"LOCATIONS","ColaPatio","Average Contents",4.76740607843137
+4,"LOCATIONS","ColaPatio","Maximum Contents",10
+4,"LOCATIONS","Carga","Total Entries",486
+4,"LOCATIONS","Carga","Average Minutes Per Entry",7.9879670781893
+4,"LOCATIONS","Carga","Average Contents",0.380603137254902
+4,"LOCATIONS","Carga","Maximum Contents",2
+4,"LOCATIONS","Botadero","Total Entries",486
+4,"LOCATIONS","Botadero","Average Minutes Per Entry",8.12346296296296
+4,"LOCATIONS","Botadero","Average Contents",0.387059117647059
+4,"LOCATIONS","Botadero","Maximum Contents",5
+4,"RESOURCE STATES BY PERCENTAGE","Pala.1","% Idle",81.0449607843137
+4,"RESOURCE STATES BY PERCENTAGE","Pala.2","% Idle",80.8947254901961
+4,"RESOURCE STATES BY PERCENTAGE","Pala","% Idle",80.9698431372549
+4,"ENTITY ACTIVITY","Volquete","Total Exits",10
+4,"ENTITY ACTIVITY","Material","Total Exits",336
+4,"VARIABLES","VStock","Current Value",424.657667160034
+4,"VARIABLES","VTon","Current Value",4860
+4,"VARIABLES","VNCarg","Current Value",486
+4,"VARIABLES","VSumEsp","Current Value",48318.699
+4,"VARIABLES","VEspProm","Current Value",99.4211913580247
+4,"VARIABLES","VMaxEsp","Current Value",396.225
+4,"VARIABLES","VFin","Current Value",1
+5,"LOCATIONS","Patio","Total Entries",335
+5,"LOCATIONS","Patio","Average Minutes Per Entry",0
+5,"LOCATIONS","Patio","Average Contents",0
+5,"LOCATIONS","Patio","Maximum Contents",1
+5,"LOCATIONS","ColaPatio","Total Entries",499
+5,"LOCATIONS","ColaPatio","Average Minutes Per Entry",92.9287374749499
+5,"LOCATIONS","ColaPatio","Average Contents",4.54621960784314
+5,"LOCATIONS","ColaPatio","Maximum Contents",10
+5,"LOCATIONS","Carga","Total Entries",489
+5,"LOCATIONS","Carga","Average Minutes Per Entry",7.81080163599182
+5,"LOCATIONS","Carga","Average Contents",0.374459019607843
+5,"LOCATIONS","Carga","Maximum Contents",2
+5,"LOCATIONS","Botadero","Total Entries",489
+5,"LOCATIONS","Botadero","Average Minutes Per Entry",7.93855214723926
+5,"LOCATIONS","Botadero","Average Contents",0.380583529411765
+5,"LOCATIONS","Botadero","Maximum Contents",5
+5,"RESOURCE STATES BY PERCENTAGE","Pala.1","% Idle",81.2079901960784
+5,"RESOURCE STATES BY PERCENTAGE","Pala.2","% Idle",81.3461078431373
+5,"RESOURCE STATES BY PERCENTAGE","Pala","% Idle",81.2770490196078
+5,"ENTITY ACTIVITY","Volquete","Total Exits",10
+5,"ENTITY ACTIVITY","Material","Total Exits",335
+5,"VARIABLES","VStock","Current Value",437.877890586853
+5,"VARIABLES","VTon","Current Value",4890
+5,"VARIABLES","VNCarg","Current Value",489
+5,"VARIABLES","VSumEsp","Current Value",46275.302
+5,"VARIABLES","VEspProm","Current Value",94.6325194274029
+5,"VARIABLES","VMaxEsp","Current Value",439.467
+5,"VARIABLES","VFin","Current Value",1
+6,"LOCATIONS","Patio","Total Entries",345
+6,"LOCATIONS","Patio","Average Minutes Per Entry",0
+6,"LOCATIONS","Patio","Average Contents",0
+6,"LOCATIONS","Patio","Maximum Contents",1
+6,"LOCATIONS","ColaPatio","Total Entries",543
+6,"LOCATIONS","ColaPatio","Average Minutes Per Entry",80.6015377532228
+6,"LOCATIONS","ColaPatio","Average Contents",4.29084656862745
+6,"LOCATIONS","ColaPatio","Maximum Contents",10
+6,"LOCATIONS","Carga","Total Entries",533
+6,"LOCATIONS","Carga","Average Minutes Per Entry",7.79293245778612
+6,"LOCATIONS","Carga","Average Contents",0.407218921568627
+6,"LOCATIONS","Carga","Maximum Contents",2
+6,"LOCATIONS","Botadero","Total Entries",533
+6,"LOCATIONS","Botadero","Average Minutes Per Entry",8.02159662288931
+6,"LOCATIONS","Botadero","Average Contents",0.419167745098039
+6,"LOCATIONS","Botadero","Maximum Contents",4
+6,"RESOURCE STATES BY PERCENTAGE","Pala.1","% Idle",79.6744803921569
+6,"RESOURCE STATES BY PERCENTAGE","Pala.2","% Idle",79.6036274509804
+6,"RESOURCE STATES BY PERCENTAGE","Pala","% Idle",79.6390539215686
+6,"ENTITY ACTIVITY","Volquete","Total Exits",10
+6,"ENTITY ACTIVITY","Material","Total Exits",345
+6,"VARIABLES","VStock","Current Value",234.938372612
+6,"VARIABLES","VTon","Current Value",5330
+6,"VARIABLES","VNCarg","Current Value",533
+6,"VARIABLES","VSumEsp","Current Value",42386.107
+6,"VARIABLES","VEspProm","Current Value",79.5236529080675
+6,"VARIABLES","VMaxEsp","Current Value",224.531000000001
+6,"VARIABLES","VFin","Current Value",1

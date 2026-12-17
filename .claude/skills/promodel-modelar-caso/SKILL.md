@@ -6,7 +6,7 @@ description: Flujo completo para resolver un caso de simulación en ProModel des
 # Resolver un caso en ProModel
 
 Skills relacionadas: `promodel-estilo-curso` (cómo modelar), `promodel-ui` (cómo construir y correr),
-`promodel-resultados` (cómo leer resultados).
+`promodel-resultados` (cómo leer resultados) y `promodel-word` (cómo generar el informe).
 
 ## Pasos
 
@@ -23,6 +23,8 @@ Skills relacionadas: `promodel-estilo-curso` (cómo modelar), `promodel-ui` (có
    - orden de magnitud con un cálculo a mano (utilización ≈ λ·E[S] / servidores).
 7. **Responder** en `soluciones/<caso>.md` con una tabla por inciso: una réplica (réplica 1) y N réplicas (mínimo y máximo).
    Escribir también los supuestos que cambian el número.
+8. **Generar el Word con `promodel-word`** a partir de la solución validada y las capturas del modelo.
+   Guardar el informe en `soluciones/<caso>.docx`.
 
 ## Trampas conocidas
 

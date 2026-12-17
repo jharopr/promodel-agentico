@@ -1,0 +1,29 @@
+﻿registro,campo,n,min,rep_min,max,rep_max,promedio,rep1,min_min,max_min
+Patio,Total Entries,6,331,1,350,2,338,331.0
+Patio,Average Minutes Per Entry,6,0,1,0,1,0,0.0
+Patio,Average Contents,6,0,1,0,1,0,0.0
+Patio,Maximum Contents,6,1,1,1,1,1,1.0
+ColaPatio,Total Entries,6,496,4,543,6,511.2,505.0
+ColaPatio,Average Minutes Per Entry,6,80.6,6,98.04,4,90.37,91.1276673267327
+ColaPatio,Average Contents,6,4.291,6,4.767,4,4.52,4.51171294117647
+ColaPatio,Maximum Contents,6,10,1,10,1,10,10.0
+Carga,Total Entries,6,486,4,533,6,501.2,495.0
+Carga,Average Minutes Per Entry,6,7.793,6,8.142,1,7.95,8.1421595959596
+Carga,Average Contents,6,0.3745,5,0.4072,6,0.3906,0.395134215686275
+Carga,Maximum Contents,6,2,1,2,1,2,2.0
+Botadero,Total Entries,6,486,4,533,6,501.2,495.0
+Botadero,Average Minutes Per Entry,6,7.939,5,8.123,4,8.041,8.05462828282828
+Botadero,Average Contents,6,0.3806,5,0.4192,6,0.3951,0.39088637254902
+Botadero,Maximum Contents,6,4,1,5,3,4.5,4.0
+Pala.1,% Idle,6,79.67,6,81.21,5,80.48,80.2994803921569,8126.80,8283.21
+Pala.2,% Idle,6,79.6,6,81.35,5,80.47,80.1870980392157,8119.57,8297.30
+Pala,% Idle,6,79.64,6,81.28,5,80.47,80.2432892156863,8123.18,8290.26
+Volquete,Total Exits,6,10,1,10,1,10,10.0
+Material,Total Exits,6,331,1,350,2,338,331.0
+VStock,Current Value,6,234.9,6,468.7,2,379.6,344.01181602478
+VTon,Current Value,6,4860,4,5330,6,5012,4950.0
+VNCarg,Current Value,6,486,4,533,6,501.2,495.0
+VSumEsp,Current Value,6,4.239e+04,6,4.832e+04,4,4.566e+04,45486.2650000001
+VEspProm,Current Value,6,79.52,6,99.42,4,91.31,91.8914444444446
+VMaxEsp,Current Value,6,224.5,6,439.5,5,359.9,379.103
+VFin,Current Value,6,1,1,1,1,1,1.0
